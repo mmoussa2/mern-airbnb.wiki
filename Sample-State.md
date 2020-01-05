@@ -86,7 +86,6 @@
         recieverId: 101,
         bookingId: 2,
         amount: 200
-        
       },
       2: {
         id:2
