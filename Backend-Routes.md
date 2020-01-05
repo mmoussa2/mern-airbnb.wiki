@@ -36,10 +36,6 @@
  * PATCH /api/transactions/:id - edit/cancel transaction
 
 
-# 5- comments:
- * POST /api/properties/:property_id/comments
- * DELETE /api/properties/:property_id/comments
-
-# 6- likes:
- * POST /api/images/:image_id/likes - like an image
- * DELETE /api/images/:image_id/likes - unlike an image
+# 5- property_reviews:
+ * POST /api/properties/:property_id/reviews
+ * DELETE /api/properties/:property_id/reviews
