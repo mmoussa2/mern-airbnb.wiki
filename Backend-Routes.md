@@ -29,7 +29,7 @@
  * PATCH /api/bookings/:id - edit booking
  * DELETE /api/bookings/:id - cancel a booking
 
-# 4- booking:
+# 4- transactions:
  * GET /api/transactions/ - returns relevant transactions (filtered by data/params)
  * GET /api/transactions/:id - returns a transaction 
  * POST /api/transactions - creates a transaction
